@@ -10,9 +10,6 @@
 #include "narrowphase/player.hpp"
 
 
-#include "narrowphase/sprite.hpp"
-#include "narrowphase/handler.hpp"
-
 #define SCREEN_WIDTH 1280
 #define SCREEN_HEIGHT 720
 
